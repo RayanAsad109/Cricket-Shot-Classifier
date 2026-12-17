@@ -1,0 +1,4 @@
+learning_rate,best_epoch,train_accuracy,val_accuracy,train_loss,val_loss
+0.01,9,1.0,0.632,0.022,1.395
+0.001,14,0.992,0.614,0.212,1.163
+0.0001,14,0.649,0.509,1.136,1.402

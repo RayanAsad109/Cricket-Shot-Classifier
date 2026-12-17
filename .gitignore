@@ -1,0 +1,25 @@
+# Python environments and caches
+.venv/
+.venv_ml/
+.venv_symbolic/
+__pycache__/
+*.pyc
+
+# IDE settings
+.idea/
+
+# Dataset (download from Roboflow instead; see README)
+dataset/
+
+# Large model files (ml_head_weights.npz is enough to run ml_inference.py)
+*.keras
+
+# Files from other labs / old drafts, not part of this project
+judge.py
+person1_*.txt
+human_eval1.csv
+samples_test_image.jpg
+/ml_eval.csv
+eval/ml_eval_before.csv
+/human_eval.csv
+gitignore
